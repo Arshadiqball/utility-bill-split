@@ -1,0 +1,13 @@
+{
+  "rows": [
+    {
+      "name": "electric",
+      "amount": 40
+    },
+    {
+      "name": "gas",
+      "amount": 22
+    }
+  ],
+  "total": 62
+}
